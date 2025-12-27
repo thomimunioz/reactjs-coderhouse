@@ -1,0 +1,34 @@
+.catalogContainer {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 36px;
+    padding: 40px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.filterSide {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-left: 4px;
+}
+
+
+.productsMain {
+    flex-grow: 1;
+    width: 100%;
+}
+
+.productGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 25px;
+}
+
+.noResults {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 50px;
+    color: #666;
+}

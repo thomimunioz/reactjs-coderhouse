@@ -1,0 +1,149 @@
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: "Open Sans", sans-serif;
+}
+
+.backBtn {
+    background: transparent;
+    border: none;
+    color: #f5c400;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 20px;
+    transition: color 0.2s;
+}
+
+.backBtn:hover {
+    color: #fff;
+}
+
+.detailCard {
+    background-color: #1d1d1d;
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+.imageSection {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.imageSection img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.infoSection {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.title {
+    font-size: 32px;
+    margin: 0;
+    border-bottom: 2px solid #f5c400;
+    padding-bottom: 10px;
+}
+
+.artist {
+    font-size: 24px;
+    color: #f4e04d;
+    margin: 15px 0;
+    font-weight: 400;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.specs {
+    margin: 20px 0;
+    color: #ccc;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.description {
+    font-style: italic;
+    color: #bbb;
+    margin-top: 15px;
+    line-height: 1.6;
+    border-left: 3px solid #f5c400;
+    padding-left: 15px;
+}
+
+.actions {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.quantitySelector {
+    display: flex;
+    align-items: center;
+    background-color: #333;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.quantitySelector button {
+    background: transparent;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background 0.2s;
+}
+
+.quantitySelector button:hover {
+    background-color: #f5c400;
+    color: #1d1d1d;
+}
+
+.quantitySelector span {
+    padding: 0 15px;
+    font-weight: bold;
+    min-width: 30px;
+    text-align: center;
+}
+
+.addBtn {
+    background-color: #ba1f1f;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    flex-grow: 1;
+    transition: all 0.2s ease;
+}
+
+.addBtn:hover {
+    background-color: #f4e04d;
+    color: #1d1d1d;
+    transform: translateY(-2px);
+}
+
+.statusMsg {
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+}

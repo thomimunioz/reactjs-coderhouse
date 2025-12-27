@@ -1,0 +1,153 @@
+.navbar {
+    background-color: #212529;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    height: 80px;
+}
+
+.logo {
+    height: 80px;
+    width: auto;
+    cursor: pointer;
+}
+
+.rightContent {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navLinks a {
+    color: #f4e04d;
+    text-decoration: none;
+    font-weight: 400;
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+    margin-left: 30px;
+    transition: color 0.2s, text-shadow 0.2s;
+}
+
+.navLinks a:hover {
+    color: #ffcc00;
+    text-shadow: 0 0 3px #ffcc00;
+}
+
+.searchContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.suggestionsDropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    max-height: 200px;
+    overflow-y: auto;
+    background-color: #f9f5f0;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+.suggestionItem {
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.suggestionItem:hover{
+    background-color: #f4e04d;
+    color: #212529;
+    font-weight: 500;
+}
+
+.searchInput {
+    width: 350px;
+    padding: 10px 15px;
+    box-sizing: border-box;
+    border: 2px solid #f4e04d;
+    border-right: none;
+    border-radius: 5px 0 0 5px; 
+    font-size: 16px;
+    outline: none;
+    background-color: #f9f5f0;
+    color: #212529;
+}
+
+.input{
+    background-color: #f9f5f0;
+}
+
+.searchButton {
+    background-color: #f4e04d;
+    border: 2px solid #f4e04d;
+    padding: 8px 15px;
+    height: 42px;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0; 
+    color: #282c34;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+}
+
+.searchButton:hover{
+    border: 2px solid #f4e04d;
+}
+
+.cartWrapper {
+    position: relative;
+}
+
+.cartButton {
+    background-color: #f5c400; 
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 20px;
+    cursor: pointer;
+    color: #1d1d1d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cartBadge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background-color: #f5c400;
+    color: #1d1d1d;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 0 2px #212529;
+}
+
+.cartButton:hover {
+    background-color: #ffcc00;
+}
+
+.cartBadge {
+    transition: transform 0.2s ease;
+}
+
+.cartWrapper:hover .cartBadge {
+    transform: scale(1.1);
+}
